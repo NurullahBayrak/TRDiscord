@@ -1,0 +1,10 @@
+{
+  "name": "TRDiscord",
+  "description": "Uçtan uca şifreli, sesli ve yazılı kanallara sahip, rol tabanlı moderasyon ve canlı analiz paneli sunan Türkçe topluluk iletişim platformu.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
